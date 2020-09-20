@@ -1,4 +1,11 @@
-Chips-V contains a number of tests and benchmarks.
+Chips-V contains a number of tests and benchmarks. To run all the tests:
+
+``` sh
+
+cd dhrystone
+./run
+
+```
 
 ## Unit Tests
 
@@ -18,7 +25,7 @@ The units that form the RISC-V CPU have their own simulation unit tests. The uni
 
 A port of the dhrystone benchmark can also be run in the simulator. 
 
-```
+``` sh
 
 cd dhrystone
 ./run
