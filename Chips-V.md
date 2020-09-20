@@ -1,11 +1,3 @@
-
-
-
-
-
-
-
-
 ## Installation
 
 ### Install the Chips-V
@@ -98,5 +90,3 @@ stdout
 cpu halted
 
 ```
-
-
