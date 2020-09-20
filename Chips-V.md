@@ -93,7 +93,7 @@ cpu halted
 
 ## Customising the SoC
 
-In the default example, the Veilog contained two streaming outputs, `stdin` and `stdout`, each consisting of a bus, and a ready and valid signal for handshaking (e.g. to connect to a UART).
+In the default example, the Veilog contained two streaming outputs, `stdin` and `stdout`, each consisting of a bus, and a ready and valid signal for handshaking (e.g. to connect to a UART). There is a more detailed description of the [interface](https://github.com/dawsonjon/chips_v/wiki/Streaming-Interface).
 
 ``` verilog
 
